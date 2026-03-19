@@ -10,6 +10,7 @@ An AI-powered document processing tool that uses Google's Gemini API for intelli
 - 📊 **Table Extraction**: Automatically detects and extracts tables from documents
 - 📝 **Form Field Detection**: Identifies and extracts form fields from PDFs
 - ✏️ **PDF Form Filling**: Fill PDF forms programmatically
+- 🧠 **Static PDF Overlay Filling**: Detects input regions in non-fillable PDFs with Gemini and overlays text, dates, multiline content, and checkmarks by page coordinates
 - 🔗 **Google Workspace Integration** (Optional): Connect with Google Docs and Drive via GWS CLI
 - 🎨 **Modern UI**: Beautiful, responsive interface inspired by Qomplement
 
@@ -108,8 +109,24 @@ This will start:
 
 ### PDF Form Operations
 
-- `GET /api/pdf/form-fields/:filename` - Get form fields from a PDF
-- `POST /api/pdf/fill-form/:filename` - Fill a PDF form with data
+- `GET /api/pdf/form-fields/:filename` - Get detected PDF fields from a PDF. For native AcroForms this returns actual form fields; for static forms it uses Gemini to detect fillable regions and returns `fieldStrategy: "overlay"`.
+- `POST /api/pdf/fill-form/:filename` - Fill a PDF with data. Native forms are filled directly; static forms are filled by drawing text/checkmarks back onto the PDF at AI-detected coordinates.
+
+### Static PDF Form Filling
+
+The form filler supports two PDF strategies:
+
+- `acro`: Standard interactive PDF forms with native AcroForm fields
+- `overlay`: Static PDFs with no native fields, where Gemini detects fillable regions from page images and the server draws values back onto the PDF with `pdf-lib`
+
+Overlay filling currently supports:
+
+- Single-line text fields
+- Date fields
+- Multiline text areas
+- Checkboxes / tick boxes
+
+This allows forms like visa, passport, and consulate application PDFs to be filled even when they are visually structured forms instead of true interactive PDFs.
 
 ### Google Workspace (GWS) - Optional
 
@@ -156,10 +173,12 @@ ai-document-parser/
 3. **AI Analysis**: Gemini API analyzes the document content, extracting:
    - Text content with formatting
    - Tables and structured data
-   - Form fields (for PDFs)
+   - Form fields (for native PDFs)
+   - Fillable regions for static PDFs via coordinate-based overlay detection
    - Document structure
    - Summary and key information
-4. **Display Results**: The frontend displays both the original document and AI analysis side-by-side
+4. **Form Filling**: The app maps extracted source data to either native form fields or AI-detected overlay fields
+5. **Display Results**: The frontend displays both the original document and AI analysis side-by-side
 
 ## Technologies Used
 
