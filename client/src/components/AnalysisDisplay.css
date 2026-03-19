@@ -1,0 +1,123 @@
+.analysis-display {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.analysis-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 18px;
+  border-bottom: 1px solid #2a2a2a;
+  margin-bottom: 18px;
+}
+
+.analysis-header h3 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #ffffff;
+  margin: 0;
+}
+
+.reset-btn-small {
+  padding: 6px 12px;
+  background: #242424;
+  border: 1px solid #2a2a2a;
+  border-radius: 6px;
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.reset-btn-small:hover {
+  background: #2a2a2a;
+  border-color: #3a3a3a;
+}
+
+.analysis-markdown {
+  flex: 1;
+  overflow-y: auto;
+  font-size: 13px;
+  line-height: 1.8;
+  color: #ffffff;
+}
+
+.analysis-markdown h2 {
+  font-size: 16px;
+  font-weight: 600;
+  margin-top: 24px;
+  margin-bottom: 12px;
+  color: #ffffff;
+}
+
+.analysis-markdown h2:first-child {
+  margin-top: 0;
+}
+
+.analysis-markdown h3 {
+  font-size: 14px;
+  font-weight: 600;
+  margin-top: 20px;
+  margin-bottom: 8px;
+  color: #ffffff;
+}
+
+.analysis-markdown p {
+  margin-bottom: 14px;
+  color: #b3b3b3;
+}
+
+.analysis-markdown ul,
+.analysis-markdown ol {
+  margin-left: 24px;
+  margin-bottom: 14px;
+  color: #b3b3b3;
+}
+
+.analysis-markdown li {
+  margin-bottom: 6px;
+}
+
+.analysis-markdown table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 16px 0;
+}
+
+.analysis-markdown table th,
+.analysis-markdown table td {
+  padding: 8px;
+  border: 1px solid #2a2a2a;
+  text-align: left;
+  color: #ffffff;
+}
+
+.analysis-markdown table th {
+  background: #242424;
+  font-weight: 600;
+}
+
+.analysis-markdown code {
+  background: #242424;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-size: 13px;
+  font-family: 'Monaco', 'Menlo', monospace;
+  color: #ffffff;
+}
+
+.analysis-markdown pre {
+  background: #242424;
+  padding: 18px;
+  border-radius: 8px;
+  overflow-x: auto;
+  margin: 16px 0;
+}
+
+.analysis-markdown pre code {
+  background: transparent;
+  padding: 0;
+}

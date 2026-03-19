@@ -1,0 +1,190 @@
+.results-panel {
+  width: 340px;
+  background: #1a1a1a;
+  border-left: 1px solid #2a2a2a;
+  display: flex;
+  flex-direction: column;
+  height: calc(100vh - 68px);
+}
+
+.results-tabs {
+  display: flex;
+  border-bottom: 1px solid #2a2a2a;
+}
+
+.results-tab {
+  flex: 1;
+  padding: 18px 16px;
+  background: transparent;
+  border: none;
+  color: #b3b3b3;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: color 0.2s;
+  border-bottom: 2px solid transparent;
+  margin-bottom: -1px;
+}
+
+.results-tab:hover {
+  color: #ffffff;
+}
+
+.results-tab.active {
+  color: #ffffff;
+  border-bottom-color: #2563eb;
+}
+
+.results-content {
+  flex: 1;
+  padding: 28px 26px 32px;
+  overflow-y: auto;
+}
+
+.results-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 28px;
+}
+
+.results-title {
+  font-size: 17px;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+.download-btn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: #242424;
+  border: 1px solid #2a2a2a;
+  border-radius: 6px;
+  padding: 7px 12px;
+  color: #ffffff;
+  font-size: 13px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.download-btn:hover {
+  background: #2a2a2a;
+}
+
+.download-btn svg {
+  width: 16px;
+  height: 16px;
+}
+
+.results-empty {
+  text-align: center;
+  padding: 76px 24px;
+  color: #666;
+}
+
+.results-empty-icon {
+  font-size: 48px;
+  margin-bottom: 16px;
+  opacity: 0.5;
+}
+
+.results-empty-text {
+  font-size: 13px;
+}
+
+.results-markdown {
+  font-size: 13px;
+  line-height: 1.8;
+  color: #ffffff;
+}
+
+.results-markdown h2 {
+  font-size: 16px;
+  font-weight: 600;
+  margin-top: 24px;
+  margin-bottom: 12px;
+  color: #ffffff;
+}
+
+.results-markdown h2:first-child {
+  margin-top: 0;
+}
+
+.results-markdown h3 {
+  font-size: 14px;
+  font-weight: 600;
+  margin-top: 18px;
+  margin-bottom: 8px;
+  color: #ffffff;
+}
+
+.results-markdown p {
+  margin-bottom: 14px;
+  color: #b3b3b3;
+}
+
+.results-markdown ul,
+.results-markdown ol {
+  margin-left: 20px;
+  margin-bottom: 14px;
+  color: #b3b3b3;
+}
+
+.results-markdown li {
+  margin-bottom: 6px;
+}
+
+.results-markdown table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 16px 0;
+  font-size: 12px;
+}
+
+.results-markdown table th,
+.results-markdown table td {
+  padding: 6px;
+  border: 1px solid #2a2a2a;
+  text-align: left;
+  color: #ffffff;
+}
+
+.results-markdown table th {
+  background: #242424;
+  font-weight: 600;
+}
+
+.results-markdown code {
+  background: #242424;
+  padding: 2px 4px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-family: 'Monaco', 'Menlo', monospace;
+  color: #ffffff;
+}
+
+.results-markdown pre {
+  background: #242424;
+  padding: 12px;
+  border-radius: 6px;
+  overflow-x: auto;
+  margin: 12px 0;
+}
+
+.results-markdown pre code {
+  background: transparent;
+  padding: 0;
+}
+
+.settings-content h4 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #ffffff;
+  margin-bottom: 20px;
+}
+
+.settings-list {
+  display: flex;
+  flex-direction: column;
+}

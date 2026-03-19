@@ -1,0 +1,33 @@
+# AI Document Parser - Cursor Rules
+
+## Project Overview
+This is an AI-powered document processing tool using Gemini API and GWS CLI.
+
+## Tech Stack
+- Backend: Node.js, Express, Gemini API
+- Frontend: React, Vite
+- Document Processing: pdf-parse, pdf-lib, mammoth, xlsx
+- Google Workspace: GWS CLI integration
+
+## Code Style
+- Use ES6+ features
+- Follow async/await patterns
+- Use meaningful variable names
+- Add error handling to all async operations
+- Use try-catch blocks for error handling
+
+## File Structure
+- Server code in `/server`
+- Client code in `/client`
+- Shared utilities in respective directories
+- Uploads stored in `/server/uploads`
+
+## API Conventions
+- RESTful endpoints
+- JSON responses
+- Error responses include `error` and `message` fields
+- Success responses include `success: true`
+
+## Environment Variables
+- GEMINI_API_KEY: Required for AI processing
+- PORT: Server port (default: 3001)

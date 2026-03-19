@@ -1,0 +1,31 @@
+.top-bar {
+  height: 68px;
+  background: #1a1a1a;
+  border-bottom: 1px solid #2a2a2a;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 32px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.top-bar-left {
+  flex: 0 0 auto;
+}
+
+.brand {
+  font-size: 18px;
+  font-weight: 600;
+  color: #ffffff;
+  letter-spacing: -0.3px;
+}
+
+.top-bar-center {
+  flex: 1;
+}
+
+.top-bar-right {
+  flex: 0 0 auto;
+}
